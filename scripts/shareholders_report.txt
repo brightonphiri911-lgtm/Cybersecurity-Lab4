@@ -1,0 +1,12 @@
+Shareholder Name                | Share Percentage (%) | Share Class
+---------------------------------------------------------------------
+Dr. Rajesh Naidoo               | 18.00                | Ordinary
+Cedar Health Holdings (Pty) Ltd | 15.00                | Ordinary
+Dr. Johan van der Merwe         | 12.00                | Ordinary
+Reddy Family Trust              | 11.00                | Ordinary
+Thabo Molefe                    | 10.00                | Ordinary
+Sarah Botha                     | 9.00                 | Ordinary
+Dr. Ahmed Kara                  | 8.00                 | Preferential
+Naledi Zulu                     | 7.00                 | Ordinary
+Michael Roberts                 | 6.00                 | Ordinary
+Dr. Vikram Chetty               | 4.00                 | Preferential
